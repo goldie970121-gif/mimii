@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hedgehog Run</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div id="game">
+    <div class="title">HEDGEHOG RUN</div>
+    <div class="subtitle">A LITTLE HEDGEHOG ADVENTURE</div>
+<div id="hud">
+  DISTANCE: <span id="score">0</span> m
+  <br>
+  BEST: <span id="best">0</span> m
+  <br>
+  🪙 COINS: <span id="coins">0</span>
+  <div id="boostWrap" class="hidden">
+    <div id="boostLabel">🍎 BOOST!</div>
+    <div id="boostTrack"><div id="boostBar"></div></div>
+  </div>
+</div>
+
+<div id="menu">
+  <h2 id="menuTitle">HEDGEHOG RUN</h2>
+  <p id="menuText">DODGE THE CARS! GRAB COINS 🪙 EAT APPLES 🍎 TO BOOST!</p>
+  <button id="startBtn">START GAME</button>
+</div>
+
+<div id="controls">
+  <button id="leftBtn">◀</button>
+  <button id="rightBtn">▶</button>
+</div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
